@@ -10,7 +10,9 @@ export default function HoursSection() {
           {hours.map((entry) => (
             <div key={entry.day} className="flex items-center justify-between px-4 py-3">
               <dt className="font-medium text-stone-800">{entry.day}</dt>
-              <dd className="text-stone-600">{entry.time}</dd>
+              <dd className="text-stone-600">
+                {entry.open && entry.close ? `${entry.open} – ${entry.close}` : 'Closed'}
+              </dd>
             </div>
           ))}
         </dl>
