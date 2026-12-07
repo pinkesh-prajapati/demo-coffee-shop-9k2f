@@ -1,4 +1,4 @@
-import { galleryItems } from '../data/site.js';
+import { gallery } from '../data/site.js';
 
 export default function GallerySection() {
   return (
@@ -6,7 +6,7 @@ export default function GallerySection() {
       <div className="max-w-6xl mx-auto px-4">
         <h2 id="gallery-heading" className="text-3xl font-bold text-stone-800 mb-8">Gallery</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {galleryItems.map((item) => (
+          {gallery.map((item) => (
             <div
               key={item.id}
               role="img"

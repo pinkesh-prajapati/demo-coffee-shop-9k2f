@@ -1,4 +1,4 @@
-import Hero from './components/Hero.jsx';
+import Hero from './components/HeroSection.jsx';
 import MenuSection from './components/MenuSection.jsx';
 import HoursSection from './components/HoursSection.jsx';
 import GallerySection from './components/GallerySection.jsx';

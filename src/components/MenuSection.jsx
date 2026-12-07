@@ -1,4 +1,4 @@
-import { menuItems } from '../data/site.js';
+import { menu } from '../data/site.js';
 
 export default function MenuSection() {
   return (
@@ -7,7 +7,7 @@ export default function MenuSection() {
         <h2 className="text-3xl font-bold text-stone-900 mb-2">Menu</h2>
         <p className="text-stone-600 mb-8">Simple drinks, made slowly.</p>
         <ul className="divide-y divide-stone-200">
-          {menuItems.map((item) => (
+          {menu.map((item) => (
             <li
               key={item.name}
               className="flex items-baseline justify-between py-4"
