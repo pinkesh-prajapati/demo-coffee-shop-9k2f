@@ -19,7 +19,7 @@ export default function MenuSection() {
                 <p className="text-sm text-stone-600">{item.description}</p>
               </div>
               <span className="text-lg font-medium text-amber-700">
-                {item.price}
+                ${item.price.toFixed(2)}
               </span>
             </li>
           ))}

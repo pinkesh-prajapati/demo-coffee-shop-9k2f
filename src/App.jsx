@@ -1,9 +1,9 @@
-import Hero from './components/Hero.jsx';
+import HeroSection from './components/HeroSection.jsx';
 import MenuSection from './components/MenuSection.jsx';
 import HoursSection from './components/HoursSection.jsx';
 import GallerySection from './components/GallerySection.jsx';
 import ContactSection from './components/ContactSection.jsx';
-import Footer from './components/Footer.jsx';
+import site from './data/site.js';
 
 export default function App() {
   return (
@@ -14,14 +14,18 @@ export default function App() {
       >
         Skip to content
       </a>
-      <Hero />
+      <HeroSection />
       <main id="main-content">
         <MenuSection />
         <HoursSection />
         <GallerySection />
         <ContactSection />
       </main>
-      <Footer />
+      <footer className="bg-stone-900 py-8 text-center text-sm text-stone-300">
+        <p>
+          © {new Date().getFullYear()} {site.name}. All rights reserved.
+        </p>
+      </footer>
     </div>
   );
 }
